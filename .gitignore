@@ -1,0 +1,31 @@
+# Compiled / packaged binaries and build artifacts
+*.exe
+*.pkg
+*.pyz
+*.o
+*.obj
+*.pyc
+__pycache__/
+build/
+build_test/
+dist/
+
+# Video recordings and large runtime logs
+*.mp4
+logs/
+
+# Academic submission documents, personal folders, and scratch utilities
+24CSB0A79/
+pdf/
+scratch/
+Downloads/
+*.docx
+*.pdf
+
+# Virtual environments and caches
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
