@@ -7,6 +7,7 @@
 [![Status: Final Submission](https://img.shields.io/badge/Status-Final%20Submission-success.svg)]()
 
 > **Theory of Automata & Compiler Design (TOA & CD) — Capstone Project**  
+> **Contributors:** [@vsprakashsidda](https://github.com/vsprakashsidda) & [@SGanesh89178](https://github.com/SGanesh89178)  
 > **Inherited Baseline Foundation:** Prior GNN-HBC + GRU Compiler Optimization Prototype
 
 ---
