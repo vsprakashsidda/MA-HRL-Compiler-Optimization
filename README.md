@@ -226,7 +226,7 @@ Simply launch either executable directly from the repository root:
 
 ## 📄 Technical Methodology
 
-See [RESEARCH_METHODOLOGY.md](compiler-opt-main/RESEARCH_METHODOLOGY.md) and [CONTEXT.md](compiler-opt-main/CONTEXT.md) for the transition world model, state-space derivations, and reward mechanics. Prebuilt Windows GUI binaries are attached under [Releases](https://github.com/vsprakashsidda/MA-HRL-Compiler-Optimization/releases).
+See [RESEARCH_METHODOLOGY.md](compiler-opt-main/RESEARCH_METHODOLOGY.md) and [CONTEXT.md](compiler-opt-main/CONTEXT.md) for the transition world model, state-space derivations, and reward mechanics . Prebuilt Windows GUI binaries are attached under [Releases](https://github.com/vsprakashsidda/MA-HRL-Compiler-Optimization/releases).
 
 ---
 
